@@ -1,0 +1,132 @@
+
+:root {
+  --base-color: #ffffff;
+  --base-varient: #e8e9ed;
+  --text-cpl: #111528;
+  --secondary-color: #232738;
+  --primary-color: #3a435d;
+  --accent-color: #0071ff;
+}
+
+.dark-mode {
+  --base-color: #111528;
+  --base-varient: #232738;
+  --text-cpl: #ffffff;
+  --secondary-color: #e8e9ed;
+  --primary-color: #ffffff;
+  --accent-color: #4da3ff;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  height: 100vh;
+  background-color: var(--base-color);
+  color: var(--text-cpl);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header {
+  padding: 60px 40px;
+  background-color: var(--base-varient);
+  transition: background-color 0.3s ease;
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  color: var(--primary-color);
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+  color: var(--secondary-color);
+}
+
+p {
+  font-size: 1rem;
+  max-width: 600px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+
+button {
+  padding: 12px 20px;
+  margin: 5px 10px 0 0;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn {
+  background-color: var(--accent-color);
+  color: var(--base-color);
+}
+
+.btn:hover {
+  background-color: #0056cc;
+}
+
+.btn1 {
+  background-color: var(--primary-color);
+  color: var(--base-color);
+}
+
+.btn1:hover {
+  background-color: var(--secondary-color);
+}
+
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 26px;
+  margin-bottom: 20px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+input:checked + .slider {
+  background-color: var(--accent-color);
+}
+
+input:checked + .slider:before {
+  transform: translateX(24px);
+}

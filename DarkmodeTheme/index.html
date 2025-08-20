@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode Theme</title>
+    <link rel="stylesheet" href="style.css">
+
+
+    <script>
+        (function () {
+            const darkMode = localStorage.getItem("dark-mode");
+            if (darkMode === "enabled") {
+                document.documentElement.classList.add("dark-mode");
+                document.documentElement.setAttribute("data-dark", "true");
+            }
+        })();
+    </script>
+</head>
+
+<body>
+    <header>
+        <!-- Toggle Switch -->
+        <label class="switch">
+            <input type="checkbox" id="darkToggle" onclick="toggleDarkMode()">
+            <span class="slider"></span>
+        </label>
+
+        <h1>Hello Everyone! I'm Gerald De Palubos</h1>
+        <h2>Software Engineer</h2>
+        <p>
+           Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas autem deserunt cum maiores tempora ipsam totam repellat sapiente voluptate officiis dolores excepturi, minus sed reiciendis! Possimus reprehenderit nostrum unde ad?
+        </p>
+        <button class="btn">Contact Me</button>
+        <button class="btn1">View Portfolio</button>
+    </header>
+    <script src="darkmode.js" defer></script>
+</body>
+
+</html>
